@@ -67,14 +67,3 @@ Set `BBOX` (west, south, east, north in WGS84) and `ZOOM`, then run all cells. N
 
 - This pulls tiles from Google's **public map tile endpoint**, not the licensed Google Maps/Earth imagery API — this is a common, widely-used technique, but it sits outside Google's official supported API terms of service, so it's best suited for research/prototyping rather than production or commercial use. For sanctioned high-resolution commercial access, Google's Maps Platform Static/Tiles API (paid) is the compliant alternative.
 - Large AOIs at high zoom levels can require downloading a very large number of individual tiles — be mindful of request volume and rate limits.
-
-## Possible Extensions
-
-- Batch-download tiles for a list of AOIs (e.g. multiple PMGSY habitation locations) in one run
-- Add a `lyrs=s` (no-labels) toggle as a notebook parameter rather than a separate documented URL
-- Cache downloaded tiles locally to avoid re-fetching on repeated runs over overlapping AOIs
-- Feed the clipped high-resolution imagery into the supervised classification workflow from the companion raster notebook for finer building/settlement-level land-cover mapping
-
-## License
-
-Add a license of your choice (e.g., MIT) here.
